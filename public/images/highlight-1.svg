@@ -1,0 +1,24 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#08111B"/>
+  <rect x="56" y="56" width="1488" height="988" rx="36" fill="url(#bg1)" stroke="rgba(255,255,255,0.08)"/>
+  <path d="M120 840H1480" stroke="#D8B45C" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M180 760L380 620L560 680L760 460L950 520L1150 300L1380 190" stroke="#D8B45C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="380" cy="620" r="18" fill="#D8B45C"/>
+  <circle cx="760" cy="460" r="18" fill="#D8B45C"/>
+  <circle cx="1150" cy="300" r="18" fill="#D8B45C"/>
+  <rect x="180" y="218" width="310" height="170" rx="22" fill="#0D1E2E" stroke="#1E3B52"/>
+  <text x="220" y="282" fill="#D8B45C" font-size="24" font-family="Arial, sans-serif" letter-spacing="4">TRADING FLOOR</text>
+  <text x="220" y="332" fill="#E8E1D1" font-size="42" font-family="Arial, sans-serif" font-weight="700">Read. React. Rebalance.</text>
+  <rect x="1020" y="640" width="340" height="190" rx="24" fill="#112637"/>
+  <path d="M1088 770L1148 690L1216 722L1288 612" stroke="#2FAE84" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1088" y="710" width="32" height="60" rx="10" fill="#D8B45C"/>
+  <rect x="1140" y="660" width="32" height="110" rx="10" fill="#2FAE84"/>
+  <rect x="1192" y="682" width="32" height="88" rx="10" fill="#D8B45C"/>
+  <rect x="1244" y="602" width="32" height="168" rx="10" fill="#2FAE84"/>
+  <defs>
+    <linearGradient id="bg1" x1="140" y1="110" x2="1410" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1623"/>
+      <stop offset="1" stop-color="#132638"/>
+    </linearGradient>
+  </defs>
+</svg>

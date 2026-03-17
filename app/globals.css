@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #070b12;
+  --foreground: #f5ecd8;
+  --navy: #070b12;
+  --gold: #c8a96a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(26, 107, 85, 0.22), transparent 24%),
+    radial-gradient(circle at 88% 10%, rgba(167, 86, 44, 0.16), transparent 18%),
+    radial-gradient(circle at 50% 120%, rgba(200, 169, 106, 0.1), transparent 24%),
+    linear-gradient(180deg, #070b12 0%, #0b121c 48%, #070b12 100%);
+  color: var(--foreground);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(circle at center, black 42%, transparent 100%);
+  opacity: 0.18;
+}
+
+::selection {
+  background: rgba(200, 169, 106, 0.3);
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.section-space {
+  @apply py-16 sm:py-20 lg:py-24;
+}
+
+.section-grid {
+  @apply grid gap-6 xl:gap-8;
+}
+
+.section-grid-split {
+  @apply grid items-stretch gap-6 xl:gap-8 lg:grid-cols-2;
+}
+
+.section-copy {
+  @apply max-w-3xl;
+}
+
+.panel {
+  @apply rounded-[30px] border border-white/10 bg-[linear-gradient(180deg,rgba(245,236,216,0.96),rgba(233,222,204,0.92))] text-ink shadow-soft backdrop-blur;
+}
+
+.panel-dark {
+  @apply rounded-[30px] border border-white/10 bg-white/5 text-white shadow-soft backdrop-blur-xl;
+}
+
+.surface-dark {
+  @apply rounded-[32px] border border-white/10 bg-white/[0.04] text-white shadow-soft backdrop-blur-xl;
+}
+
+.surface-paper {
+  @apply rounded-[32px] border border-black/5 bg-[linear-gradient(180deg,rgba(245,236,216,0.96),rgba(233,222,204,0.92))] text-ink shadow-soft backdrop-blur;
+}
+
+.surface-dark-inset {
+  @apply rounded-[24px] border border-white/10 bg-black/20;
+}
+
+.surface-paper-inset {
+  @apply rounded-[24px] border border-black/5 bg-white/70;
+}
+
+.gold-ring {
+  box-shadow: 0 0 0 1px rgba(200, 169, 106, 0.25);
+}
+
+.ribbon-shell {
+  @apply border-y border-white/10 bg-white/[0.04] backdrop-blur-xl;
+}

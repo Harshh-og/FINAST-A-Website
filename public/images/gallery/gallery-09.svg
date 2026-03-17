@@ -1,0 +1,14 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#0A121C"/>
+  <rect x="56" y="56" width="1488" height="1088" rx="38" fill="#121C2A" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="1328" cy="190" r="128" fill="#1A6B55" fill-opacity="0.18"/>
+  <circle cx="236" cy="994" r="142" fill="#A7562C" fill-opacity="0.16"/>
+  <rect x="184" y="176" width="1232" height="708" rx="34" fill="#1A2432" stroke="rgba(255,255,255,0.05)"/>
+  <path d="M592 632L720 312L848 632" stroke="#D4AF37" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="656" y="632" width="128" height="90" rx="16" fill="#D4AF37"/>
+  <rect x="550" y="738" width="340" height="34" rx="17" fill="#E6DDCD" fill-opacity="0.2"/>
+  <rect x="310" y="940" width="980" height="40" rx="20" fill="#E6DDCD" fill-opacity="0.08"/>
+  <text x="222" y="258" fill="#F3EAD8" font-size="58" font-family="Arial, sans-serif" font-weight="700">FINAST₹A gallery slot 09</text>
+  <text x="222" y="314" fill="#D4AF37" font-size="20" font-family="Arial, sans-serif" letter-spacing="6">AWARD MOMENT</text>
+  <text x="222" y="1082" fill="#98A5B8" font-size="24" font-family="Arial, sans-serif">Use this placeholder with a prize, trophy, or winning team photo.</text>
+</svg>

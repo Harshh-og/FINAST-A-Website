@@ -1,0 +1,26 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1100" fill="#08111A"/>
+  <rect x="56" y="56" width="1488" height="988" rx="36" fill="url(#bg4)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="140" y="160" width="620" height="300" rx="30" fill="#0D1E2E"/>
+  <text x="192" y="244" fill="#D8B45C" font-size="24" font-family="Arial, sans-serif" letter-spacing="4">PITCH STAGE</text>
+  <text x="192" y="320" fill="#F1E8D7" font-size="48" font-family="Arial, sans-serif" font-weight="700">Business ideas made visible</text>
+  <path d="M210 390H646" stroke="#E8E1D1" stroke-opacity="0.42" stroke-width="10" stroke-linecap="round"/>
+  <rect x="860" y="174" width="546" height="760" rx="34" fill="#102334"/>
+  <rect x="930" y="258" width="408" height="240" rx="22" fill="#0A1622"/>
+  <path d="M984 334H1282" stroke="#D8B45C" stroke-width="12" stroke-linecap="round"/>
+  <path d="M984 394H1232" stroke="#F1E8D7" stroke-opacity="0.65" stroke-width="10" stroke-linecap="round"/>
+  <path d="M984 454H1186" stroke="#F1E8D7" stroke-opacity="0.42" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="430" cy="744" r="162" fill="#153145"/>
+  <rect x="396" y="598" width="68" height="210" rx="34" fill="#D8B45C"/>
+  <rect x="350" y="790" width="160" height="54" rx="27" fill="#0A1622"/>
+  <rect x="962" y="612" width="340" height="214" rx="26" fill="#0A1622"/>
+  <rect x="1028" y="678" width="44" height="88" rx="12" fill="#2FAE84"/>
+  <rect x="1102" y="638" width="44" height="128" rx="12" fill="#D8B45C"/>
+  <rect x="1176" y="598" width="44" height="168" rx="12" fill="#2FAE84"/>
+  <defs>
+    <linearGradient id="bg4" x1="88" y1="102" x2="1490" y2="1004" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1623"/>
+      <stop offset="1" stop-color="#152837"/>
+    </linearGradient>
+  </defs>
+</svg>
